@@ -11,108 +11,132 @@
 
     <form action="#" method="post" enctype="multipart/form-data">
 
-        <!-- 1.(Text Input) -->
-        <p>
-            <label for="fullname">Full Name:</label><br>
-            <input type="text" id="fullname" name="fullname"
-                   placeholder="Enter your full name"
-                   required minlength="3" maxlength="50">
-        </p>
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
 
-        <!-- 2.(Email) -->
-        <p>
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email"
-                   placeholder="example@domain.com" required>
-        </p>
+            <!-- 1.(Text Input) -->
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name"
+                       required minlength="3" maxlength="50">
+            </p>
 
-        <!-- 3.(Password) -->
-        <p>
-            <label for="password">Password:</label><br>
-            <input type="password" id="password" name="password"
-                   placeholder="At least 6 characters (letters & numbers)"
-                   required minlength="6"
-                   pattern="(?=.*[A-Za-z])(?=.*\d).{6,}"
-                   title="Password must be at least 6 characters and include letters and numbers">
-        </p>
+            <!-- 2.(Email) -->
+            <p>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"
+                       placeholder="example@domain.com" required>
+            </p>
 
-        <!-- 4.(Date) -->
-        <p>
-            <label for="birthdate">Birth Date:</label><br>
-            <input type="date" id="birthdate" name="birthdate"
-                   required max="2026-12-31">
-        </p>
+            <!-- 3.(Password) -->
+            <p>
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password"
+                       placeholder="At least 6 characters (letters & numbers)"
+                       required minlength="6"
+                       pattern="(?=.*[A-Za-z])(?=.*\d).{6,}"
+                       title="Password must be at least 6 characters and include letters and numbers">
+            </p>
 
-        <!-- 5.(Radio Buttons) -->
-        <p>
-            <label>Gender:</label><br>
-            <input type="radio" id="male" name="gender" value="male" required>
-            <label for="male">Male</label>
+            <!-- 4.(Date) -->
+            <p>
+                <label for="birthdate">Birth Date:</label><br>
+                <input type="date" id="birthdate" name="birthdate"
+                       required max="2026-12-31">
+            </p>
+        </fieldset>
 
-            <input type="radio" id="female" name="gender" value="female">
-            <label for="female">Female</label>
-        </p>
+        <!-- Account Details -->
+        <fieldset>
+            <legend>Account Details</legend>
 
-        <!-- 6.(Select Dropdown) -->
-        <p>
-            <label for="country">Country:</label><br>
-            <select id="country" name="country" required>
-                <option value="" disabled selected>-- Select Country --</option>
-                <option value="ps">فلسطين</option>
-                <option value="jo">الأردن</option>
-                <option value="eg">مصر</option>
-                <option value="sa">السعودية</option>
-                <option value="other">أخرى</option>
-            </select>
-        </p>
+            <!-- 5.(Radio Buttons) -->
+            <p>
+                <label>Gender:</label><br>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
 
-        <!-- 7.(Range Slider) -->
-        <p>
-            <label for="experience">Programming Experience Level (0 - 10):</label><br>
-            <input type="range" id="experience" name="experience"
-                   min="0" max="10" value="5"
-                   oninput="expVal.value = this.value">
-            <output id="expVal" for="experience">5</output>
-        </p>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </p>
 
-        <!-- 8.(File Upload) -->
-        <p>
-            <label for="photo">Personal Photo:</label><br>
-            <input type="file" id="photo" name="photo" accept="image/*">
-        </p>
+            <!-- 6.(Select Dropdown) -->
+            <p>
+                <label for="country">Country:</label><br>
+                <select id="country" name="country" required>
+                    <option value="" disabled selected>-- Select Country --</option>
+                    <option value="ps">فلسطين</option>
+                    <option value="jo">الأردن</option>
+                    <option value="eg">مصر</option>
+                    <option value="sa">السعودية</option>
+                    <option value="other">أخرى</option>
+                </select>
+            </p>
+        </fieldset>
 
-        <!-- 9.(Checkboxes) -->
-        <p>
-            <label>Interests:</label><br>
-            <input type="checkbox" id="web" name="interests" value="web">
-            <label for="web">Web Development</label><br>
+        <!-- Experience & Skills -->
+        <fieldset>
+            <legend>Experience &amp; Skills</legend>
 
-            <input type="checkbox" id="mobile" name="interests" value="mobile">
-            <label for="mobile">Mobile Applications</label><br>
+            <!-- 7.(Range Slider) -->
+            <p>
+                <label for="experience">Programming Experience Level (0 - 10):</label><br>
+                <input type="range" id="experience" name="experience"
+                       min="0" max="10" value="5"
+                       oninput="expVal.value = this.value">
+                <output id="expVal" for="experience">5</output>
+            </p>
 
-            <input type="checkbox" id="ai" name="interests" value="ai">
-            <label for="ai">Artificial Intelligence</label>
-        </p>
+            <!-- 9.(Checkboxes) -->
+            <p>
+                <label>Interests:</label><br>
+                <input type="checkbox" id="web" name="interests" value="web">
+                <label for="web">Web Development</label><br>
 
-        <!-- 10.(Textarea) -->
-        <p>
-            <label for="bio">Bio:</label><br>
-            <textarea id="bio" name="bio" rows="4" cols="40"
-                      placeholder="Write a brief description about yourself..."
-                      required maxlength="300"></textarea>
-        </p>
+                <input type="checkbox" id="mobile" name="interests" value="mobile">
+                <label for="mobile">Mobile Applications</label><br>
 
-        <!-- Terms & Conditions -->
-        <p>
-            <input type="checkbox" id="terms" name="terms" required>
-            <label for="terms">I agree to the Terms &amp; Conditions</label>
-        </p>
+                <input type="checkbox" id="ai" name="interests" value="ai">
+                <label for="ai">Artificial Intelligence</label>
+            </p>
+        </fieldset>
 
-        <!-- 11.(Submit & Reset Buttons) -->
-        <p>
-            <button type="submit">Submit</button>
-            <button type="reset">Reset Fields</button>
-        </p>
+        <!-- Additional Information -->
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <!-- 8.(File Upload) -->
+            <p>
+                <label for="photo">Personal Photo:</label><br>
+                <input type="file" id="photo" name="photo" accept="image/*">
+            </p>
+
+            <!-- 10.(Textarea) -->
+            <p>
+                <label for="bio">Bio:</label><br>
+                <textarea id="bio" name="bio" rows="4" cols="40"
+                          placeholder="Write a brief description about yourself..."
+                          required maxlength="300"></textarea>
+            </p>
+        </fieldset>
+
+        <!-- Terms & Submit -->
+        <fieldset>
+            <legend>Confirmation</legend>
+
+            <p>
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the Terms &amp; Conditions</label>
+            </p>
+
+            <!-- 11.(Submit Button) -->
+            <p>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset Fields</button>
+            </p>
+        </fieldset>
 
     </form>
 
